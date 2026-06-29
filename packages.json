@@ -1,0 +1,8 @@
+{
+  "name": "rich-text-telegram-bot",
+  "version": "1.0.0",
+  "main": "api/bot.js",
+  "dependencies": {
+    "gramy": "^1.34.0"
+  }
+}
